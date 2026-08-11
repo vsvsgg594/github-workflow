@@ -1,0 +1,23 @@
+name: learning-github-worklfows
+
+on:
+ push:
+   branches:
+     - main
+
+jobs:
+  learning:
+     runs-on: ubuntu-latest
+
+     steps:
+       - name: Print name
+         run: echo ""hello"
+
+       - name: Print node version
+         run: node --version
+
+       - name: npm version
+         run: npm -version 
+
+
+
